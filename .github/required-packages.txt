@@ -1,0 +1,24 @@
+# HG5585F-CT (AP) 必需包；! 前缀表示禁止出现
+# Maofan 主题 4 包
+maofan-data
+maofan-stun
+luci-app-maofan
+luci-theme-maofan
+# DNS + DHCPv4 + nftset
+dnsmasq-full
+# MT7916D 无线 + WED/NPU
+kmod-mt7915e
+kmod-mt7916-firmware
+wpad-openssl
+# AP 不需要的服务插件
+!ddns-scripts
+!luci-app-ddns
+!openlist
+!luci-app-openlist
+!vlmcsd
+!luci-app-vlmcsd
+!luci-app-homeproxy
+!sing-box
+!sing-box-tiny
+!luci-app-honk
+!tailscale
