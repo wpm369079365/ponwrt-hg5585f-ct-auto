@@ -107,7 +107,7 @@ jobs:
           fi
 
   build:
-    name: Build ${{ env.DEVICE_NAME }}
+    name: Build HG5585F-CT (AP)
     runs-on: ubuntu-24.04
     timeout-minutes: 360
     needs: [resolve, check-upstream]
